@@ -1,0 +1,24 @@
+{
+  "grants": [
+    {
+      "src": ["owner@example.com"],
+      "dst": ["198.51.100.10", "192.0.2.10"],
+      "ip": ["tcp:22"]
+    },
+    {
+      "src": ["owner@example.com"],
+      "dst": ["192.0.2.20"],
+      "ip": ["tcp:8000"]
+    },
+    {
+      "src": ["owner@example.com"],
+      "dst": ["192.0.2.30"],
+      "ip": ["tcp:3389"]
+    },
+    {
+      "src": ["owner@example.com"],
+      "dst": ["192.0.2.40"],
+      "ip": ["tcp:443"]
+    }
+  ]
+}
